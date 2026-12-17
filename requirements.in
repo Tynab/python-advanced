@@ -1,5 +1,5 @@
 # Các gói cấp cao mà repo thực sự cần. Sửa file này, rồi sinh lại requirements.txt:
 #   pip-compile requirements.in --output-file requirements.txt
 jupyter==1.1.1
-nbconvert==7.17.2
+nbconvert==7.18.0
 nbformat==5.10.4
