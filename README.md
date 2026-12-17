@@ -9,7 +9,7 @@
     3. Mean, median, mod của Total và Rating.
 
 # CÀI ĐẶT VÀ CHẠY
-1. Cài Python 3.11 (xem `.python-version`).
+1. Cài Python 3.11, bản 3.11.5 trở lên (xem `.python-version`).
 2. Cài thư viện: `pip install -r requirements.txt`
 3. Mở notebook: `jupyter lab` rồi chọn `DA08_BaiTap1_An.ipynb`, `DA08_BaiTap2_An.ipynb` hoặc `DA08_BaiTap3_An.ipynb`.
 4. Chạy test: `python -m unittest discover -s tests -t .`
