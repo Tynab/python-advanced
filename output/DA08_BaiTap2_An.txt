@@ -1,0 +1,62 @@
+BÀI 1
+- Ngày 2: Mua
+- Ngày 3: Bán
+- Ngày 4: Giữ nguyên
+- Ngày 5: Giữ nguyên
+- Ngày 6: Mua
+- Ngày 7: Giữ nguyên
+- Ngày 8: Mua
+
+BÀI 2
+- 82: không là số nguyên tố.
+- 15: không là số nguyên tố.
+- 4: không là số nguyên tố.
+- 95: không là số nguyên tố.
+- 36: không là số nguyên tố.
+- 32: không là số nguyên tố.
+- 29: là số nguyên tố.
+
+BÀI 3
+(Quy định áp dụng từ 01/07/2026)
+- Nhân viên 1:
+    + Lương cơ bản: 8,662,425
+    + Phụ cấp: 6,962,243
+    + Bảo hiểm (BH): 909,554
+    + Thuế TNCN (PIT): 0
+    + Lương thực nhận: 14,715,114
+- Nhân viên 2:
+    + Lương cơ bản: 18,673,656
+    + Phụ cấp: 4,625,323
+    + Bảo hiểm (BH): 1,960,734
+    + Thuế TNCN (PIT): 291,912
+    + Lương thực nhận: 21,046,333
+- Nhân viên 3:
+    + Lương cơ bản: 68,806,443
+    + Phụ cấp: 7,929,513
+    + Bảo hiểm (BH): 5,495,064
+    + Thuế TNCN (PIT): 7,648,178
+    + Lương thực nhận: 63,592,714
+- Nhân viên 4:
+    + Lương cơ bản: 48,052,977
+    + Phụ cấp: 4,982,722
+    + Bảo hiểm (BH): 5,045,563
+    + Thuế TNCN (PIT): 2,998,027
+    + Lương thực nhận: 44,992,109
+- Nhân viên 5:
+    + Lương cơ bản: 6,819,925
+    + Phụ cấp: 4,323,888
+    + Bảo hiểm (BH): 716,092
+    + Thuế TNCN (PIT): 0
+    + Lương thực nhận: 10,427,721
+- Nhân viên 6:
+    + Lương cơ bản: 40,375,595
+    + Phụ cấp: 8,522,886
+    + Bảo hiểm (BH): 4,239,438
+    + Thuế TNCN (PIT): 2,415,904
+    + Lương thực nhận: 42,243,139
+- Nhân viên 7:
+    + Lương cơ bản: 56,963,471
+    + Phụ cấp: 7,553,168
+    + Bảo hiểm (BH): 5,376,635
+    + Thuế TNCN (PIT): 5,228,001
+    + Lương thực nhận: 53,912,003
