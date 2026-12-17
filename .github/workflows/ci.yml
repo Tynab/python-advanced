@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: ".python-version"
+          cache: "pip"
+
+      - name: Cài thư viện
+        run: python -m pip install -r requirements.txt
+
+      - name: Chạy unit test
+        run: python -m unittest discover -s tests -t . -v
+
+      - name: Chạy lại cả 3 notebook
+        run: |
+          for notebook in DA08_BaiTap*.ipynb; do
+            jupyter nbconvert --to notebook --execute "$notebook" --output-dir "$RUNNER_TEMP"
+          done
