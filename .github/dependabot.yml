@@ -4,7 +4,22 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # Gom mọi bản nâng cấp pip trong tuần vào một PR, và các bản vá bảo mật
+    # vào một PR khác, để requirements.txt không bị nhiều PR cùng sửa.
+    groups:
+      python-packages:
+        applies-to: version-updates
+        patterns:
+          - "*"
+      python-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
